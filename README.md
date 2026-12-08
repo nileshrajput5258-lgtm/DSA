@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0202-happy-number) |
 | [3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/3297-count-substrings-that-can-be-rearranged-to-contain-a-string-i) |
 ## String
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0485-max-consecutive-ones) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
 | [0977-squares-of-a-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
@@ -116,4 +119,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

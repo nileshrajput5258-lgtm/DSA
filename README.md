@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0875-koko-eating-bananas) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0202-happy-number) |
 | [0367-valid-perfect-square](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0441-arranging-coins) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

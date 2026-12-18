@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0075-sort-colors) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0189-rotate-array) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0367-valid-perfect-square) |

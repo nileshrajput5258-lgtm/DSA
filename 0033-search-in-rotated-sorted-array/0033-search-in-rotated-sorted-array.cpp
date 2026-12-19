@@ -8,34 +8,20 @@ public:
             if(nums[mid] == target){
                 return mid;
             }
-            else{
-                
-                if(nums[mid] > nums[nums.size()-1]){
-                    if(nums[mid] < target){
-                        low = mid+1;
-                    }
-                    else{
-                        if(target < nums[0]){
-                            low = mid+1;
-                        }
-                        else{
-                            high = mid-1;
-                        }
-                    }
-                   
+            if(nums[mid] >= nums[low]){
+                if(nums[low] <= target && nums[mid] >= target){
+                    high = mid-1;
                 }
                 else{
-                    if(target < nums[mid]){
-                        high = mid-1;
-                    }
-                    else{
-                        if(target > nums[nums.size()-1]){
-                            high = mid-1;
-                        }
-                        else{
-                            low = mid+1;
-                        }
-                    }
+                    low = mid+1;
+                }
+            }
+            else{
+                if(nums[mid] <= target && nums[high] >= target){
+                    low = mid+1;
+                }
+                else{
+                    high = mid-1;
                 }
             }
         }

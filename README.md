@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0202-happy-number) |
+| [0326-power-of-three](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0441-arranging-coins) |
 ## Floyd's Cycle Finding Algorithm
@@ -159,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0069-sqrtx) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/nileshrajput5258-lgtm/DSA/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
